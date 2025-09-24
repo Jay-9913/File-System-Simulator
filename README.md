@@ -1,20 +1,24 @@
 # 🗂️ Python File System Simulator
 
-This project is a simple **command-line file system simulator** written in Python. 
-It allows you to create directories, create and read files, write content, navigate between folders, and list items just like in a real file system.
+This is a simple **file system simulator** that runs in the terminal. It lets you do basic file and folder operations like a real computer.
 
-## 🚀 Features
+---
 
-* Create directories and files
-* Read and write file contents
-* Navigate between directories (`cd`)
-* List files and directories (`ls`)
-* Track file size and modification time
+## 🚀 What it can do
 
+* Make new folders (directories)
+* Create new files and write content in them
+* Read files to see what is inside
+* Update files by adding or changing content
+* Move between folders
+* List files and folders in the current place
+* Keep track of when files were made or changed
 
-## 💾 Usage
+---
 
-When you run the program, you’ll see a menu like this:
+## 🖥️ Menu Options
+
+When you run the program, you will see:
 
 ```
 File System:
@@ -28,63 +32,25 @@ Choose operation from below:
 7. Exit
 ```
 
-### Example session:
+### What each option does:
 
-1. Create a directory:
-
-   ```
-   Select from the menu:
-   1
-   DIR: Documents
-   Directory 'Documents' created.
-   ```
-
-2. Move into that directory:
-
-   ```
-   Select from the menu:
-   6
-   DIR: Documents
-   ```
-
-3. Create a file:
-
-   ```
-   Select from the menu:
-   2
-   File Name: notes.txt
-   File content: Python is awesome!
-   File 'notes.txt' created successfully
-   ```
-
-4. Read the file:
-
-   ```
-   Select from the menu:
-   3
-   File: notes.txt
-   Python is awesome!
-   ```
-
-5. List files:
-
-   ```
-   Select from the menu:
-   5
-   Listing: /root/Documents:
-   - notes.txt
-   ```
+* **1. Create DIR** → Make a new folder here.
+* **2. Create File** → Make a new file and type some content.
+* **3. Read File** → See what is inside a file.
+* **4. Write File** → Add or change content in a file.
+* **5. List Files** → Show all files and folders here.
+* **6. Change DIR** → Go into a folder or type `..` to go back.
+* **7. Exit** → Close the program.
 
 ---
 
 ## 📌 Notes
 
-* Use `6` → `..` to go **back one directory**.
-* File sizes are measured as the number of characters in the file.
-* Modification time updates whenever you overwrite file content.
+* File size is counted by the number of letters and symbols.
+* When you change a file, the program keeps track of the new modification time.
 
 ---
 
 ## 📜 License
 
-This project is for learning purposes. Feel free to fork and extend it.
+This project is for learning and practice purposes. You can use it and improve it too!
